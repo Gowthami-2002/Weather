@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 2.5rem;
+    background: linear-gradient(135deg, deepskyblue, lightpink);
+    animation: gradientShift 6s ease-in-out infinite alternate;
+}
+input {
+    width: 400px;
+    height: 55px;
+    padding: 0 15px;
+    font-size: 1.2rem;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    transform: scale(1.03);
+}
+button {
+    margin-top: 20px;
+    background: linear-gradient(135deg, lightgoldenrodyellow, gold);
+    padding: 18px 40px;
+    color: #222;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+    transition: all 0.4s ease;
+}
+button:hover {
+    background: linear-gradient(135deg, lightsalmon, tomato);
+    color: white;
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+@keyframes gradientShift {
+    0% {
+        background: linear-gradient(135deg, deepskyblue, lightpink);
+    }
+    50% {
+        background: linear-gradient(135deg, turquoise, peachpuff);
+    }
+    100% {
+        background: linear-gradient(135deg, mediumpurple, lightcoral);
+    }
+}
